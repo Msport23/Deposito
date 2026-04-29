@@ -1,5 +1,13 @@
 package cuentas;
 
+/**
+ * Clase que representa una cuenta bancaria.
+ *
+ * @author Alain Montiel Servan
+ * @version 0.3
+ * @since 0.1
+ * @see <a href="https://docs.oracle.com/en/java/">Java Documentation</a>
+ */
 public class CCuenta {
 
     private String nombre;
@@ -7,19 +15,40 @@ public class CCuenta {
     private double saldo;
     private double tipoInterés;
 
+    /**
+     * Constructor por defecto.
+     */
     public CCuenta() {
     }
 
+    /**
+     * Constructor con parámetros.
+     *
+     * @param nom Nombre del titular de la cuenta.
+     * @param cue Número de cuenta.
+     * @param sal Saldo inicial.
+     * @param tipo Tipo de interés.
+     */
     public CCuenta(String nom, String cue, double sal, double tipo) {
         nombre = nom;
         cuenta = cue;
         saldo = sal;
     }
 
+    /**
+     * Devuelve el estado actual de la cuenta (saldo).
+     *
+     * @return Saldo actual de la cuenta.
+     */
     public double estado() {
         return getSaldo();
     }
 
+    /**
+     * Permite retirar una cantidad de dinero de la cuenta.
+     *
+     * @param cantidad Cantidad a retirar.
+     */
     public void retirar(double cantidad) {
         try {
             System.out.println("Retiro en cuenta:" + cantidad);
@@ -35,6 +64,11 @@ public class CCuenta {
         }
     }
 
+    /**
+     * Permite ingresar dinero en la cuenta.
+     *
+     * @param cantidad Cantidad a ingresar.
+     */
     public void ingresar(double cantidad) {
         try {
             System.out.println("Ingreso en cuenta:" + cantidad);
@@ -48,56 +82,72 @@ public class CCuenta {
     }
 
     /**
-     * @return el nombre
+     * Obtiene el nombre del titular.
+     *
+     * @return Nombre del titular.
      */
     public String getNombre() {
         return nombre;
     }
 
     /**
-     * @param nombre asignar el nombre
+     * Establece el nombre del titular.
+     *
+     * @param nombre Nombre del titular.
      */
     public void setNombre(String nombre) {
         this.nombre = nombre;
     }
 
     /**
-     * @return devuelve la cuenta
+     * Obtiene el número de cuenta.
+     *
+     * @return Número de cuenta.
      */
     public String getCuenta() {
         return cuenta;
     }
 
     /**
-     * @param cuenta asignar cuenta
+     * Establece el número de cuenta.
+     *
+     * @param cuenta Número de cuenta.
      */
     public void setCuenta(String cuenta) {
         this.cuenta = cuenta;
     }
 
     /**
-     * @return devuelve el saldo
+     * Obtiene el saldo actual.
+     *
+     * @return Saldo de la cuenta.
      */
     public double getSaldo() {
         return saldo;
     }
 
     /**
-     * @param saldo asignar el saldo
+     * Establece el saldo de la cuenta.
+     *
+     * @param saldo Nuevo saldo.
      */
     public void setSaldo(double saldo) {
         this.saldo = saldo;
     }
 
     /**
-     * @return devuelve tipo de interés.
+     * Obtiene el tipo de interés.
+     *
+     * @return Tipo de interés.
      */
     public double getTipoInterés() {
         return tipoInterés;
     }
 
     /**
-     * @param tipoInterés asigna el tipo de interés.
+     * Establece el tipo de interés.
+     *
+     * @param tipoInterés Tipo de interés a asignar.
      */
     public void setTipoInterés(double tipoInterés) {
         this.tipoInterés = tipoInterés;
